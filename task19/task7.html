@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="card" style="font-size: 14px;">Card 1 content</div>
+<div class="card" style="font-size: 16px;">Card 2 content</div>
+<div class="card" style="font-size: 18px;">Card 3 content</div>
+
+<script>
+
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let currentSize = parseInt(window.getComputedStyle(card).fontSize);
+        card.style.fontSize = (currentSize + 2) + "px";
+    });
+</script>
+</body>
+</html>
